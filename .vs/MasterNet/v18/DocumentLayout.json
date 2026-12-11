@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\dotnet\\MasterNet\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{4888F558-D75A-4136-98BB-DEA384D450F2}|src\\MasterNet.Infrastructure\\MasterNet.Infrastructure.csproj|c:\\dotnet\\masternet\\src\\masternet.infrastructure\\photos\\photoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4888F558-D75A-4136-98BB-DEA384D450F2}|src\\MasterNet.Infrastructure\\MasterNet.Infrastructure.csproj|solutionrelative:src\\masternet.infrastructure\\photos\\photoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{34C8DDE2-6EE8-47B2-AC08-D117A9091747}|Solution Items{34C8DDE2-6EE8-47B2-AC08-D117A9091747}|C:\\dotnet\\MasterNet\\docker-compose.yml||{06C066C6-04A2-4E5D-8202-439FD4234EF1}",
       "RelativeMoniker": "D:0:0:{34C8DDE2-6EE8-47B2-AC08-D117A9091747}|Solution Items{34C8DDE2-6EE8-47B2-AC08-D117A9091747}|solutionrelative:docker-compose.yml||{06C066C6-04A2-4E5D-8202-439FD4234EF1}"
     },
@@ -37,10 +41,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{545BE680-3961-4BCA-A1F7-6C7E90D342EE}|src\\MasterNet.WebApi\\MasterNet.WebApi.csproj|c:\\dotnet\\masternet\\src\\masternet.webapi\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{545BE680-3961-4BCA-A1F7-6C7E90D342EE}|src\\MasterNet.WebApi\\MasterNet.WebApi.csproj|solutionrelative:src\\masternet.webapi\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4888F558-D75A-4136-98BB-DEA384D450F2}|src\\MasterNet.Infrastructure\\MasterNet.Infrastructure.csproj|c:\\dotnet\\masternet\\src\\masternet.infrastructure\\photos\\photoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4888F558-D75A-4136-98BB-DEA384D450F2}|src\\MasterNet.Infrastructure\\MasterNet.Infrastructure.csproj|solutionrelative:src\\masternet.infrastructure\\photos\\photoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{4888F558-D75A-4136-98BB-DEA384D450F2}|src\\MasterNet.Infrastructure\\MasterNet.Infrastructure.csproj|c:\\dotnet\\masternet\\src\\masternet.infrastructure\\photos\\cloudinarysettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -82,7 +82,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 14,
           "Children": [
             {
               "$type": "Bookmark",
@@ -106,13 +106,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "docker-compose.yml",
               "DocumentMoniker": "C:\\dotnet\\MasterNet\\docker-compose.yml",
               "RelativeDocumentMoniker": "docker-compose.yml",
               "ToolTip": "C:\\dotnet\\MasterNet\\docker-compose.yml",
               "RelativeToolTip": "docker-compose.yml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAEAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
               "WhenOpened": "2026-12-10T14:50:14.849Z",
               "EditorCaption": "",
@@ -120,7 +120,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "MasterNet.WebApi.http",
               "DocumentMoniker": "C:\\dotnet\\MasterNet\\src\\MasterNet.WebApi\\MasterNet.WebApi.http",
               "RelativeDocumentMoniker": "src\\MasterNet.WebApi\\MasterNet.WebApi.http",
@@ -129,12 +129,11 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
               "WhenOpened": "2026-12-10T14:38:27.187Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "rating.json",
               "DocumentMoniker": "C:\\dotnet\\MasterNet\\src\\MasterNet.Persistence\\SeedData\\rating.json",
               "RelativeDocumentMoniker": "src\\MasterNet.Persistence\\SeedData\\rating.json",
@@ -147,7 +146,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "price.json",
               "DocumentMoniker": "C:\\dotnet\\MasterNet\\src\\MasterNet.Persistence\\SeedData\\price.json",
               "RelativeDocumentMoniker": "src\\MasterNet.Persistence\\SeedData\\price.json",
@@ -160,7 +159,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "instructor.json",
               "DocumentMoniker": "C:\\dotnet\\MasterNet\\src\\MasterNet.Persistence\\SeedData\\instructor.json",
               "RelativeDocumentMoniker": "src\\MasterNet.Persistence\\SeedData\\instructor.json",
@@ -173,7 +172,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "device.json",
               "DocumentMoniker": "C:\\dotnet\\MasterNet\\src\\MasterNet.Persistence\\SeedData\\device.json",
               "RelativeDocumentMoniker": "src\\MasterNet.Persistence\\SeedData\\device.json",
@@ -186,7 +185,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "course.json",
               "DocumentMoniker": "C:\\dotnet\\MasterNet\\src\\MasterNet.Persistence\\SeedData\\course.json",
               "RelativeDocumentMoniker": "src\\MasterNet.Persistence\\SeedData\\course.json",
@@ -199,7 +198,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\dotnet\\MasterNet\\src\\MasterNet.WebApi\\appsettings.json",
               "RelativeDocumentMoniker": "src\\MasterNet.WebApi\\appsettings.json",
@@ -212,7 +211,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "ExceptionMiddleware.cs",
               "DocumentMoniker": "C:\\dotnet\\MasterNet\\src\\MasterNet.WebApi\\Middleware\\ExceptionMiddleware.cs",
               "RelativeDocumentMoniker": "src\\MasterNet.WebApi\\Middleware\\ExceptionMiddleware.cs",
@@ -225,15 +224,16 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 0,
               "Title": "PhotoService.cs",
               "DocumentMoniker": "C:\\dotnet\\MasterNet\\src\\MasterNet.Infrastructure\\Photos\\PhotoService.cs",
               "RelativeDocumentMoniker": "src\\MasterNet.Infrastructure\\Photos\\PhotoService.cs",
               "ToolTip": "C:\\dotnet\\MasterNet\\src\\MasterNet.Infrastructure\\Photos\\PhotoService.cs",
               "RelativeToolTip": "src\\MasterNet.Infrastructure\\Photos\\PhotoService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAA9AAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB4AAAA9AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-10T14:32:05.379Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
